@@ -1,12 +1,12 @@
 # Dependencias de ejecución, fijadas. Revisadas con pip-audit (ver docs/SECURITY.md).
-fastapi==0.143.3
-starlette==1.8.0
+fastapi==0.165.0
+starlette==1.10.0
 uvicorn[standard]==0.54.0
-pydantic==2.14.1
-pydantic-settings==2.16.0
-sqlalchemy==2.1.5
+pydantic==2.14.4
+pydantic-settings==2.16.3
+sqlalchemy==2.1.9
 openpyxl==3.1.5
-PyYAML==6.0.3
-nh3==0.3.7
+PyYAML==6.0.4
+nh3==0.3.8
 anthropic==0.120.2
 PyJWT==2.15.1
